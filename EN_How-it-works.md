@@ -19,5 +19,6 @@ Optimisations:
 * All numeric displays check which digit has changed and only rewrite those ones. 
 * For any gauge including AI, nothing is done is there is no change. 
 * If there are so many changes that the cycle time become longer than 60ms, engine changes are kept for next loop so that the priority is always given to AI, speed, altitude, DI, Engine gauges in that order.
+* All attitude positions are not present (recall arrows beyond 66° pitch) and the accuracy varies from 1/3 of a degree to 2 degrees depending on the deviation from the horizontal.
 
 Due to the limited bandwidth of the display the frame rate is about 30fps when Heading is stable, 15fps if Attitude and Heading change during the same cycle.
