@@ -1,3 +1,4 @@
+# Key principles
 4D Diablo based displays feature basic graphic function, so basic that is no double buffering, so that display zones have to be written in one pass to avoid flickering. Most of the advanced display gauges you can build are in fact images loaded from the SD Card attached to the display.
 
 For building en EFIS, we have to cope with two constraints:
@@ -22,3 +23,7 @@ Optimisations:
 * All attitude positions are not present (recall arrows beyond 66° pitch) and the accuracy varies from 1/3 of a degree to 2 degrees depending on the deviation from the horizontal.
 
 Due to the limited bandwidth of the display the frame rate is about 30fps when Heading is stable, 15fps if Attitude and Heading change during the same cycle.
+# Building the gci files
+The huge gci file containing all attitude combinations is created with a the JAVA program Gazefismain.java. This program takes the AI background, stacks the exploded version of the AI sphere on top of it, moves it up or down according to the pitch, rotates it, and finally adds the static markers. All images are written in the gci format.
+
+The gci containing the ribbon22 (22 pixels width) if built from the exploded version of the ribbon (all numbers from 0 to 9), where we keep the zone that corresponds to the value from 0.0 to 9.9 (the exploded image is moved on top of a fixed size window)
