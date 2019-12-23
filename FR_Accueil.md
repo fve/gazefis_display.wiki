@@ -68,3 +68,6 @@ Ext temperateure 12°C
 
 ## Sorties
 There is no output. Future versions will return Heading offset and QNH 
+
+# Plus d'informations
+[Comment ça marche](https://github.com/fve/gazefis_display/wiki/FR_Comment_ca_marche)
