@@ -41,10 +41,10 @@ Avec:
     // LF Line feed
 ```
 
-Exemple
-```
-:125,10000,1028,40,-200,110,1,300,432,70,93,180,110,200,35,100,138,72,12CRLF
+### Exemple
 
+:125,10000,1028,40,-200,110,1,300,432,70,93,180,110,200,35,100,138,72,12CRLF
+```
 125 Knots
 10000ft / 1013
 QNH 1028
@@ -64,7 +64,7 @@ Amp 10.0 A load
 Volts 13.8V
 Volts backup battery EFIS 7.2V
 Ext temperateure 12°C
-
+```
 
 ## Sorties
 There is no output. Future versions will return Heading offset and QNH 
