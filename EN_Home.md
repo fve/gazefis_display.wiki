@@ -73,3 +73,4 @@ There is no output. Future versions will return Heading offset and QNH
 
 # More information
 [How it works](https://github.com/fve/gazefis_display/wiki/EN_How-it-works)
+[Shopping list](https://github.com/fve/gazefis_display/wiki/Shopping-list)
