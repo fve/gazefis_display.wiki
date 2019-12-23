@@ -28,3 +28,8 @@ Optimisations:
 
 
 En raison de la bande passante limitée de l'affichage, la fréquence d'images est d'environ 30 images par seconde lorsque le cap est stable, de 15 images par seconde si l'attitude et le cap changent au cours du même cycle.
+
+# Construire les fichiers gci
+L'énorme fichier gci contenant toutes les combinaisons d'attitudes est créé avec le programme JAVA Gazefismain.java. Ce programme prend l'arrière-plan de l'horizon artificiel, empile la version éclatée de la sphère de l'horizon au-dessus, la déplace vers le haut ou vers le bas en fonction de la hauteur, la fait pivoter et ajoute enfin les marqueurs statiques. Toutes les images sont écrites au format gci.
+
+Le gci contenant le ruban22 (largeur de 22 pixels) est construit à partir de la version éclatée du ruban (tous les nombres de 0 à 9), où nous gardons la zone qui correspond à la valeur de 0,0 à 9,9 (l'image éclatée est déplacée sur le dessus d'une fenêtre de taille fixe correspondant à la partir visible du ruban)
