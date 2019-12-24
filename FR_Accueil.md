@@ -1,3 +1,5 @@
+![Photo](/fve/gazefis_display/images_for_doc/gazefis1.jpg)
+
 # gazefis_display
 Partie display du projet GAZEFIS D'EFIS open source, basé sur écran industrial 4D Systems.
 
